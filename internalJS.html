@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internal javascript</title>
+</head>
+<body>
+    <h1 style="text-align: center;">ini adalah halaman latihan internal javascript</h1>
+    <H3> berikut ini adalah contoh penggunaan eksternal JS</H3>
+    <button onclick="tampilkanPesan()">klik saya</button>
+     <hr>
+     <br>
+
+     <button onclick="alert('ini tombolkedua menggunakan inline JS');">
+        tombol kedua!
+     </button>
+     
+     <!-- ✅ TOMBOL KEMBALI KE HALAMAN UTAMA -->
+     <br><br>
+     <button class="tombol-kembali" onclick="kembaliKeIndex()">Kembali</button>
+    
+   <!-- contoh internal javascript -->
+     <script> 
+         alert("selamat datang di pembelajaran javascript");
+         // Fungsi tombol kembali — langsung ke index.html
+         function kembaliKeIndex() {
+             window.location.href = "index.html";
+         }
+     </script>
+
+    <!--contoh pemanggilan eksternal-->
+    <script src="script.js"></script>
+</body>
+</html>

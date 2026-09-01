@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resep Cilok</title>
+    <style>
+        /* === Background sesuai catatan: Biru & Putih === */
+        body {
+            background: linear-gradient(to bottom, #ffffff 50%, #d289a6 50%);
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        /* === Wadah Utama === */
+        .container {
+            background: #fff;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+        }
+
+        /* === Gambar Makanan === */
+        .gambar-makanan {
+            width: 200px;
+            height: 200px;
+            border: 3px solid #333;
+            border-radius: 15px ;
+            display: block;
+            margin: 0 auto 20px;
+            object-fit: cover;
+            transition: all 0.3s ease; /* Efek transisi */
+            cursor: pointer;
+        }
+
+        /* Efek Hover Gambar: Zoom */
+        .gambar-makanan:hover {
+            transform: scale(1.1); /* Zoom */
+        }
+
+        /* === Judul Resep === */
+        h1 {
+            text-align: center;
+            color: #333;
+            border-bottom: 2px solid #333;
+            padding-bottom: 10px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        /* Efek Hover Judul: Ubah Warna */
+        h1:hover {
+            color: #f88ab8;
+        }
+
+        /* === Bagian Bahan & Alat: Warna Sendiri === */
+        .bagian-bahan {
+            background: #f0ebef;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 8px;
+        }
+
+        /* === Bagian Cara Membuat: Warna Sendiri === */
+        .bagian-cara {
+            background: #ecaac2;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 8px;
+        }
+
+        h2 {
+            margin-top: 0;
+            color: #2c3e50;
+        }
+
+        ul, ol {
+            line-height: 1.8;
+            color: #444;
+        }
+
+        /* === Tombol: Klik Merah, Hijau === */
+        .tombol {
+            display: block;
+            width: 200px;
+            height: 50px;
+            margin: 30px auto 0;
+            font-size: 18px;
+            font-weight: bold;
+            border: 3px solid #333;
+            border-radius: 6px;
+            cursor: pointer;
+            background: #e797a5; /* Hijau */
+            transition: all 0.2s ease;
+        }
+
+        .tombol:active {
+            background: #ecd6e7;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Gambar Makanan -->
+        <img src="ilok.jpeg" alt="Cilok" class="gambar-makanan">
+
+        <!-- Judul Resep -->
+        <h1>Resep Cilok Kenyal & Gurih</h1>
+
+        <!-- Bahan-bahan -->
+        <div class="bagian-bahan">
+            <h2>Bahan-bahan:</h2>
+            <ul>
+                <li>250 gram tepung tapioka</li>
+                <li>100 gram tepung terigu</li>
+                <li>3 siung bawang putih (haluskan)</li>
+                <li>1 sdt garam</li>
+                <li>½ sdt lada bubuk</li>
+                <li>1 sdt kaldu bubuk</li>
+                <li>200 ml air panas mendidih</li>
+                <li>Isian: daging cincang/keju (opsional)</li>
+            </ul>
+
+            <h2>Alat:</h2>
+            <ul>
+                <li>Mangkok besar</li>
+                <li>Panci untuk merebus</li>
+                <li>Pisau & sendok</li>
+                <li>Sendok aduk</li>
+            </ul>
+        </div>
+
+        <!-- Cara Pembuatan -->
+        <div class="bagian-cara">
+            <h2>Cara Pembuatan:</h2>
+            <ol>
+                <li>Campur tepung tapioka, terigu, bawang putih, garam, lada, dan kaldu bubuk.</li>
+                <li>Tuang air panas sedikit demi sedikit sambil diaduk hingga adonan bisa dipulung.</li>
+                <li>Ambil sedikit adonan, bentuk bulat, isi dengan isian jika ada, tutup rapat.</li>
+                <li>Rebus air hingga mendidih, masukkan cilok, masak hingga mengapung (±5 menit).</li>
+                <li>Angkat, tiriskan, sajikan dengan bumbu kacang atau saus sambal.</li>
+            </ol>
+        </div>
+
+        <!-- Tombol Kembali -->
+        <button class="tombol" onclick="kembaliKeIndex()">Kembali</button>
+    </div>
+
+    <script>
+function kembaliKeIndex() {
+    alert("Kembali ke Halaman Utama!"); // Pesan muncul dulu
+    window.location.href = "index.html"; // Setelah tekan OK, langsung balik
+    }
+</script>
+</body>    
+</html>
